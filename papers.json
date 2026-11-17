@@ -36,6 +36,22 @@
             "section": "preprint"
         },
         {
+            "id": "gr00t2",
+            "title": "GR00T 2: Scaling Robot Foundation Models for Generalization, Dexterity, and Adaptation",
+            "title_url": "https://research.nvidia.com/labs/gear/gr00t-2/",
+            "authors": "NVIDIA",
+            "venue": "Technical Report",
+            "year": 2026,
+            "thumbnail": "assets/gr00t2/thumbnail.jpg",
+            "highlighted": false,
+            "awards": [],
+            "links": {
+                "white paper": "https://research.nvidia.com/labs/gear/gr00t-2/assets/gr00t2_whitepaper.pdf",
+                "website": "https://research.nvidia.com/labs/gear/gr00t-2/"
+            },
+            "section": "publication"
+        },
+        {
             "id": "simfoundry",
             "title": "SimFoundry: Modular and Automated Scene Generation for Policy Learning and Evaluation",
             "title_url": "https://research.nvidia.com/labs/gear/simfoundry/",
@@ -44,7 +60,11 @@
             "year": 2026,
             "thumbnail": "assets/simfoundry/thumbnail.png",
             "highlighted": true,
-            "awards": [],
+            "awards": [
+                {
+                    "text": "Best Paper Award at [CoRL 2026 Workshop: From GPU-Accelerated Simulation to Scalable and Generalizable Real Robot Policy Learning](https://corl2026-realworld-robot-learning.github.io/)"
+                }
+            ],
             "links": {
                 "arXiv": "https://arxiv.org/abs/2606.28276",
                 "website": "https://research.nvidia.com/labs/gear/simfoundry/"
