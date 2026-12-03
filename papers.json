@@ -4,6 +4,23 @@
     },
     "papers": [
         {
+            "id": "simscale",
+            "title": "SimScale: Agentic Simulation Data Scaling for Sim-to-Real Policy Learning",
+            "title_url": "https://simscale-agentic.github.io/",
+            "authors": "Tianyuan Dai*, Kevin Lin*, Yunfan Jiang, Minghuan Liu, Junhong Xu, Justin Tran, Benjamin Nguyen, Yingrui Huang, Linxi \"Jim\" Fan†, Ajay Mandlekar†, Yuke Zhu†",
+            "venue": "Under Review",
+            "year": null,
+            "thumbnail": "assets/simscale/thumbnail.jpg",
+            "highlighted": true,
+            "awards": [],
+            "links": {
+                "arXiv": "https://arxiv.org/abs/2611.41502",
+                "website": "https://simscale-agentic.github.io/",
+                "code": "https://github.com/ARISE-Initiative/simscale"
+            },
+            "section": "preprint"
+        },
+        {
             "id": "schedulegen",
             "title": "ScheduleGen: Demonstration Generation via Skill Scheduling for Multi-Arm Imitation Learning",
             "title_url": "https://njawale42.github.io/ScheduleGen/",
